@@ -1,5 +1,5 @@
 {
-  "name": "@gvaibhav/tam-mcp-server",
+  "name": "@iflow-mcp/gvaibhav-tam-mcp-server",
   "version": "1.0.1",
   "description": "Market research and business intelligence with TAM/SAM calculations and integration across 8 economic data sources: Alpha Vantage, BLS, Census Bureau, FRED, IMF, Nasdaq Data Link, OECD, and World Bank.",
   "license": "MIT",
@@ -15,7 +15,7 @@
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "tam-mcp-server": "dist/index.js"
+    "iflow-mcp_gvaibhav-tam-mcp-server": "dist/index.js"
   },
   "files": [
     "dist",
